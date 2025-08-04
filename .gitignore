@@ -1,0 +1,49 @@
+# simple_order_processing_system/.gitignore
+
+# --- Python ---
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Editor / IDE
+.vscode/        # VS Code settings
+.idea/          # IntelliJ/PyCharm settings
+*.swp           # Vim swap files
+*~              # Emacs backup files
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# MyPy
+.mypy_cache/
+
+# pytest cache
+.pytest_cache/
+
+# --- Docker ---
+# Docker Compose environment variables
+.env
+.env.*
+
+# Docker data volumes
+# These are managed by Docker Compose and should not be committed to Git.
+kafka_data/
+pg_data/
+es_data/
+zookeeper_data/

@@ -1,0 +1,2 @@
+# Ensure that shell scripts are always committed with LF line endings
+*.sh text eol=lf
